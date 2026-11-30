@@ -9,6 +9,7 @@ no clock.
 import os
 
 ENTRY_TEXT = "My laptop died at 11:58, my backup died at 11:59, and my dog ate the charger out of solidarity."
+assert len(ENTRY_TEXT) <= 120, "entry exceeds 120 characters"
 # Why this line: two timestamps a minute apart make it sound like a real
 # person recounting a genuinely cursed evening, and the dog eating the
 # charger "out of solidarity" lands the joke -- the dog is on the
